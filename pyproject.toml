@@ -1,0 +1,18 @@
+[project]
+name = "real-world-open-meteo-api-test"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "idembele70",email = "idembele70@gmail.com"}
+]
+requires-python = ">=3.11,<4"
+dependencies = [
+    "robotframework-browser (>=19.14.2,<20.0.0)",
+    "robotframework-requests (>=0.9.7,<0.10.0)",
+    "robotframework-robocop (>=8.2.7,<9.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
