@@ -20,7 +20,7 @@ Get Current Weather
     VAR    &{params}
     ...    latitude=${latitude}
     ...    longitude=${longitude}
-    ...    current_weather=${longitude}
+    ...    current_weather=true
     ${response}    GET On Session
     ...    alias=${SESSION_ALIAS}
     ...    url=v1/forecast
