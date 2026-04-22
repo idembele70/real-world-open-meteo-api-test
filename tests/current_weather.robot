@@ -1,6 +1,6 @@
 *** Settings ***
 Library             Collections
-Resource            ../resources/api_meteo.resource
+Resource            ../resources/api_weather.resource
 
 Suite Setup         Create Weather Session
 Suite Teardown      Delete All Sessions
@@ -17,14 +17,14 @@ Paris Weather Should Be Accessible
     ${response} =    Get Current Weather
     ...    latitude=${LATITUDE_PARIS}
     ...    longitude=${LONGITUDE_PARIS}
-    Should Be Equal As Integers    ${response}    200
+    Should Be Equal As Integers    ${response.status_code}    200
 
 Response contains Mandatory Weather Fields
     [Documentation]    Validate mandatory business field are present.
     ${response} =    Get Current Weather
     ...    latitude=${LATITUDE_PARIS}
     ...    longitude=${LONGITUDE_PARIS}
-    VAR    ${body} =    ${response.json()}
+    VAR    ${body}    ${response.json()}
     Dictionary Should Contain Key    ${body}    current_weather
     Dictionary Should Contain Key    ${body}[current_weather]    temperature
     Dictionary Should Contain Key    ${body}[current_weather]    windspeed

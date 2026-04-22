@@ -1,3 +1,0 @@
-[robocop]
-include = all
-exclude = too-long-test-file
