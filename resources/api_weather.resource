@@ -3,7 +3,7 @@ Library     RequestsLibrary
 
 
 *** Variables ***
-${BASE_URL}         https://vps-dc56a7e6.vps.ovh.net/open-meteo-api/
+${BASE_URL}         https://api.open-meteo.com/
 ${SESSION_ALIAS}    meteo_session
 ${LAT_PARIS}        48.8566
 ${LON_PARIS}        2.3522

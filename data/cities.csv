@@ -1,6 +1,6 @@
-${city},${latitude},${longitude}
-Paris,48.8566,2.3522
-Toulouse,43.6048,1.4442
-Brest,48.3904,-4.4861
-Strasbourg,48.5734,7.7521
-Lyon,45.7640,4.8357
+${city},${latitude},${longitude},${wmo_max_code}
+Paris,48.8566,2.3522,99
+Toulouse,43.6048,1.4442,99
+Brest,48.3904,-4.4861,99
+Strasbourg,48.5734,7.7521,99
+Lyon,45.7640,4.8357,99
