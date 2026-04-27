@@ -1,0 +1,18 @@
+{
+  "type": "object",
+  "required": ["latitude", "longitude", "current_weather"],
+  "properties": {
+    "latitude": { "type": "number" },
+    "longitude": { "type": "number" },
+    "current_weather": {
+      "type": "object",
+      "required": ["temperature", "windspeed", "weathercode", "time"],
+      "properties": {
+        "temperature": { "type": "number"},
+        "windspeed": { "type": "number"},
+        "weathercode": { "type": "integer"},
+        "time": { "type": "string"}
+      }
+    }
+  }
+}
